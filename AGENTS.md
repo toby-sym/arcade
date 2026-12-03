@@ -3,8 +3,8 @@
 ## Branches, commits and checks
 
 - Use `main` for development integration and `release` for production. Never make development commits directly on either branch.
-- Start each separate change from the latest `origin/main` on a focused `feature/`, `story/`, `fix/`, or `capability/` branch. Publish the topic branch when created. Never name a branch `codex` or use a `codex/` prefix.
-- Make small, logical commits with descriptive plain-English messages. Do not use Conventional Commit prefixes such as `feat:` or `fix:`. Preserve existing user changes and keep unrelated work separate.
+- Start each separate change from the latest `origin/main` on a focused `story/`, `capability/`, `defect/`, or, when it fits, `feature/` branch. Publish the topic branch when created. Never name a branch `codex` or use a `codex/` prefix.
+- Make small, logical commits with fully written, descriptive English messages. Do not use Conventional Commit prefixes such as `feat:` or `fix:`. Preserve existing user changes and keep unrelated work separate.
 - Run `npm run check` and the relevant production container build and smoke checks before merging. Verify the topic branch's CI. Use direct Git merges into `main`, not pull requests. Do not bypass branch protection or required checks; report a blocker instead.
 
 ## Releases and Coolify
